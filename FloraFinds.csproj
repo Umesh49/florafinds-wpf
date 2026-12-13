@@ -1,0 +1,53 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="admin-icon.png" />
+    <None Remove="admin.png" />
+    <None Remove="client.png" />
+    <None Remove="feedback.png" />
+    <None Remove="gardern.jpg" />
+    <None Remove="images\admin-icon.png" />
+    <None Remove="images\admin.png" />
+    <None Remove="images\client.png" />
+    <None Remove="images\feedback.png" />
+    <None Remove="images\gardern.jpg" />
+    <None Remove="images\leaf_background.jpg" />
+    <None Remove="images\match.png" />
+    <None Remove="images\schedule.png" />
+    <None Remove="images\volunteer.png" />
+    <None Remove="leaf_background.jpg" />
+    <None Remove="match.png" />
+    <None Remove="schedule.png" />
+    <None Remove="volunteer.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="admin-icon.png" />
+    <Resource Include="admin.png" />
+    <Resource Include="client.png" />
+    <Resource Include="feedback.png" />
+    <Resource Include="gardern.jpg" />
+    <Resource Include="images\admin-icon.png" />
+    <Resource Include="images\admin.png" />
+    <Resource Include="images\client.png" />
+    <Resource Include="images\feedback.png" />
+    <Resource Include="images\gardern.jpg" />
+    <Resource Include="images\leaf_background.jpg" />
+    <Resource Include="images\match.png" />
+    <Resource Include="images\schedule.png" />
+    <Resource Include="images\volunteer.png" />
+    <Resource Include="leaf_background.jpg" />
+    <Resource Include="match.png" />
+    <Resource Include="schedule.png" />
+    <Resource Include="volunteer.png" />
+  </ItemGroup>
+
+</Project>

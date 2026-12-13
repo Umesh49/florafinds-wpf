@@ -1,0 +1,36 @@
+﻿<Window x:Class="FloraFinds.Admin_Register"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:local="clr-namespace:FloraFinds"
+        mc:Ignorable="d"
+        Title="Admin Registration" Height="450" Width="800">
+    <Grid Background="#E7E3DA" HorizontalAlignment="Center" VerticalAlignment="Center" Width="800" Height="450">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="71*"/>
+            <ColumnDefinition Width="329*"/>
+        </Grid.ColumnDefinitions>
+        <Image Source="leaf_background.jpg" Margin="-229,-36,-214,-60" Grid.ColumnSpan="2"/>
+        <Rectangle x:Name="borderRectangle" RadiusX="33.94" RadiusY="33.94" Margin="103,119,103,95" Fill="White" Grid.ColumnSpan="2"/>
+        <StackPanel Orientation="Vertical" Margin="273,129,103,46" Grid.Column="1">
+            <TextBlock FontSize="28" FontWeight="Bold" Foreground="#FF125E3D" Margin="0,0,0,20" HorizontalAlignment="Center" Height="39" Width="255">
+                <Run Text="Admin Registration"/>
+            </TextBlock>
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,0,10">
+                <TextBlock Text="Full Name:" Foreground="#4E6E5D" Margin="0,0,10,0" VerticalAlignment="Center" />
+                <TextBox x:Name="TextBoxFullName" Width="197" Height="30"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,0,10">
+                <TextBlock Text="Email ID:" Foreground="#4E6E5D" Margin="0,0,20,0" VerticalAlignment="Center" />
+                <TextBox x:Name="TextBoxEmailID" Width="197" Height="30"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,0,10">
+                <TextBlock Text="Password:" Foreground="#4E6E5D" Margin="0,0,14,0" VerticalAlignment="Center" />
+                <PasswordBox x:Name="TextBoxPassword" Width="197" Height="30"/>
+            </StackPanel>
+            <Button x:Name="RegisterButton" Content="Register" Background="#4E6E5D" Foreground="White" BorderBrush="White" BorderThickness="1" HorizontalAlignment="Center" Click="RegisterButton_Click" Width="189" Height="40" Margin="0,20,0,0"/>
+        </StackPanel>
+        <Image Source="admin.png" Margin="71,119,313,95" OpacityMask="#FF501515" Grid.ColumnSpan="2"/>
+    </Grid>
+</Window>

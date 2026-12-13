@@ -1,0 +1,52 @@
+﻿<Window x:Class="FloraFinds.VisitHistory"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Visit History" Height="500" Width="800">
+    <Grid Background="#F4F4F4">
+        <Rectangle Fill="#8FB69C" RadiusX="10" RadiusY="10" Margin="10,10,10,10"/>
+        <TextBlock Text="Visit History" FontSize="32" FontWeight="Bold" Margin="0,20,0,20" Foreground="#5C5346" HorizontalAlignment="Center"/>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,60,0,0" Width="722">
+            <ListView x:Name="upcomingVisitsListView" Margin="0,0,0,20" Width="694">
+                <ListView.View>
+                    <GridView>
+                        <GridViewColumn Header="Client Name" Width="120">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ClientName}" Foreground="#5C5346"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
+                        <GridViewColumn Header="Volunteer Name" Width="120">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding VolunteerName}" Foreground="#5C5346"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
+                        <GridViewColumn Header="Visit Date" Width="150">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ScheduleDate}" Foreground="#5C5346"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
+                        <GridViewColumn Header="Visit Time" Width="120">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding ScheduleTime}" Foreground="#5C5346"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
+                        <GridViewColumn Header="Status" Width="80">
+                            <GridViewColumn.CellTemplate>
+                                <DataTemplate>
+                                    <TextBlock Text="{Binding Status}" Foreground="#5C5346"/>
+                                </DataTemplate>
+                            </GridViewColumn.CellTemplate>
+                        </GridViewColumn>
+                    </GridView>
+                </ListView.View>
+            </ListView>
+        </StackPanel>
+    </Grid>
+</Window>

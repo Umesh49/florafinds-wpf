@@ -1,0 +1,45 @@
+﻿<Window x:Class="FloraFinds.LoginModule"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FloraFinds"
+        mc:Ignorable="d"
+        Title="Login" Height="450" Width="800">
+
+    <Grid Background="#F4F4F4" HorizontalAlignment="Center" VerticalAlignment="Center" Width="800" Height="450">
+        <Rectangle x:Name="leftRectangle" Stroke="#FFF0FFF4" Margin="281,0,0,54" Fill="#FF34B223"/>
+        <Rectangle x:Name="radioButtonsRectangle" Stroke="#FFA32222" Margin="281,225,0,0" Fill="#FFF4F4F4"/>
+        <Image Source="/gardern.jpg" Stretch="UniformToFill" Margin="0,10,450,10"/>
+        <Border x:Name="loginFormBorder" BorderBrush="#27ae60" BorderThickness="2" CornerRadius="10" Height="282" VerticalAlignment="Center" Margin="382,0,10,0">
+            <Border.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="#FFEDE6DC" Offset="0.16"/>
+                    <GradientStop Color="#FF34B775" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+            <StackPanel Margin="20">
+                <TextBlock Text="FloraFinds" FontSize="42" FontWeight="Bold" Foreground="#FF0E4826" Margin="0,0,0,20" HorizontalAlignment="Center"/>
+
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,0,20">
+                    <TextBlock Text="Email ID:" Foreground="#27ae60" VerticalAlignment="Center" Margin="0,0,10,0" FontWeight="Bold" FontSize="16"/>
+                    <TextBox x:Name="txtEmailID" Foreground="#27ae60" BorderBrush="#27ae60" BorderThickness="2" Width="287" FontWeight="Bold" FontSize="16"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" Margin="0,0,0,20">
+                    <TextBlock Text="Password:" Foreground="#27ae60" VerticalAlignment="Center" Margin="0,0,10,0" FontWeight="Bold" FontSize="16"/>
+                    <PasswordBox x:Name="txtPassword" Foreground="#27ae60" BorderBrush="#27ae60" BorderThickness="2" Width="279" FontWeight="Bold" FontSize="16"/>
+                </StackPanel>
+
+                <Button x:Name="LoginButton" FontWeight="Bold" Content="Login" Width="200" Height="40" Background="#27ae60" Foreground="White" BorderThickness="2" HorizontalAlignment="Center" Margin="0,20,0,0" Click="LoginButton_Click">
+                    <Button.BorderBrush>
+                        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                            <GradientStop Color="Black"/>
+                            <GradientStop Color="#FFAF4444" Offset="1"/>
+                        </LinearGradientBrush>
+                    </Button.BorderBrush>
+                </Button>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Window>
